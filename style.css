@@ -1,0 +1,72 @@
+body {
+    background-color: white;
+}
+
+.a {
+    display: flex;
+    gap: 275px;
+}
+
+.a h2 {
+    font-family: sans-serif;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.b {
+    display: flex;
+}
+
+.c{
+    font-family: sans-serif;
+    font-size: 75px;
+}
+
+
+.d{
+      animation-delay: 0.5s;
+}
+.anim {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: moveup 0.5s linear forwards;
+}
+
+@keyframes  moveup{
+    100%{
+        opacity: 1px;
+        transform: translateY(0px);
+    }
+}
+
+.e {
+    font-family: sans-serif;
+    font-size: 41px;
+}
+
+.f {
+    font-size: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#i {
+    height: 50px;
+    width: 675px;
+    border-radius: 15px;
+    border: 1px solid black;
+}
+
+.g {
+    font-family: sans-serif;
+    font-size: 75px;
+}
+.zyzi {
+    border: 1px solid black;
+    height: 150px;
+}
+.bnr {
+    gap: 45px;
+}
+.ko {
+    background-color: purple;
+}
